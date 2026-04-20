@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <title>Films</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Classement de Films</h1>
+
+<table>
+    <tr>
+        <th>Film</th>
+        <th>Image</th>
+        <th>Voir plus</th>
+    </tr>
+
+    <tr>
+        <td>Pursuit of Happiness</td>
+        <td><img src="pursuit.jpg" width="150"></td>
+        <td><button onclick="goTo('pursuit.html')">Voir</button></td>
+    </tr>
+
+    <tr>
+        <td>Inglourious Basterds</td>
+        <td><img src="basterds.jpg" width="150"></td>
+        <td><button onclick="goTo('basterds.html')">Voir</button></td>
+    </tr>
+
+    <tr>
+        <td>Coach Carter</td>
+        <td><img src="coach.jpg" width="150"></td>
+        <td><button onclick="goTo('coach.html')">Voir</button></td>
+    </tr>
+</table>
+</body>
+<script>
+  function goTo(page) {
+    window.location.href = page;
+  }
+</script>
+</html>
